@@ -11,8 +11,8 @@
 
 <div class="card">
     <h2>📷 Recognize Student</h2>
-    <input type="file" id="recImage">
-    <button onclick="recognize()">Recognize</button>
+    <input type="file" id="recImage" accept="image/*">
+    <img id="recImagePreview" class="image-preview" alt="Selected image">
     <p id="result">Waiting...</p>
 </div>
 
@@ -20,7 +20,8 @@
     <h2>➕ Add Student</h2>
     <input type="text" id="name" placeholder="Name">
     <input type="text" id="className" placeholder="Class">
-    <input type="file" id="addImage">
+    <input type="file" id="addImage" accept="image/*">
+    <img id="addImagePreview" class="image-preview" alt="Selected image">
     <button onclick="addStudent()">Add Student</button>
     <p id="addResult"></p>
 </div>
