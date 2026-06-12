@@ -1,0 +1,5 @@
+/node_modules
+/dataset0
+/dataset1
+/backend/face_db.pkl
+/dataset.zip

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 class="title">🎓 Smart Attendance System</h1>
+
+<div class="card">
+    <h2>📷 Recognize Student</h2>
+    <input type="file" id="recImage">
+    <button onclick="recognize()">Recognize</button>
+    <p id="result">Waiting...</p>
+</div>
+
+<div class="card">
+    <h2>➕ Add Student</h2>
+    <input type="text" id="name" placeholder="Name">
+    <input type="text" id="className" placeholder="Class">
+    <input type="file" id="addImage">
+    <button onclick="addStudent()">Add Student</button>
+    <p id="addResult"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
